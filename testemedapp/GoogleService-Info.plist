@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyC4CHTilnibUdsjo5Plng5Xq7d5P3gjpy4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>271968401332</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.luizcarlospf.testemedapp</string>
+	<key>PROJECT_ID</key>
+	<string>testemedapp</string>
+	<key>STORAGE_BUCKET</key>
+	<string>testemedapp.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:271968401332:ios:b35b3e0c8b94dd2e9264e1</string>
+</dict>
+</plist>
